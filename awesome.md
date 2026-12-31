@@ -40,7 +40,7 @@ This is the list of resources I used while researching content for the [SA Inter
 
 ## System Design Resources
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 Solutions Architect Interview Playbook](https://valenx.org/books/sa).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 Solutions Architect Interview Playbook](https://www.amazon.com/dp/B0H295RKHP).
 
 - [System Design Primer](https://github.com/donnemartin/system-design-primer) - comprehensive system design study guide
 - [Grokking System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview) - structured course with 25+ system design problems

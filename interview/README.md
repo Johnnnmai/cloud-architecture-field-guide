@@ -9,7 +9,7 @@ Data sources used for these documents:
 - 25+ personal blogs and practitioner guides
 - 500+ urls across 80+ domains
 
-For a structured walkthrough of every round type with 200+ real examples, see [The 0→1 Solutions Architect Interview Playbook](https://valenx.org/books/sa).
+For a structured walkthrough of every round type with 200+ real examples, see [The 0→1 Solutions Architect Interview Playbook](https://www.amazon.com/dp/B0H295RKHP).
 
 Sections:
 

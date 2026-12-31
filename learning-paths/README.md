@@ -2,7 +2,7 @@
 
 What to learn and in what order, based on skill demand from 860+ SA job descriptions and real hiring data across cloud providers, consulting firms, and enterprise companies.
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 Solutions Architect Interview Playbook](https://valenx.org/books/sa).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 Solutions Architect Interview Playbook](https://www.amazon.com/dp/B0H295RKHP).
 
 
 ## Core Skills

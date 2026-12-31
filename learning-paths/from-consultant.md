@@ -80,4 +80,4 @@ You can step into an SA role by pairing your consulting skills with cloud platfo
 
 You can close the client communication gap that most SAs struggle with. Understanding how to run a discovery session, present options with clear trade-offs, manage stakeholder expectations, and build long-term client relationships - these are skills that technically deep SAs often lack. When you walk into a customer engagement, you know how to structure the conversation, identify the real requirements behind the stated ones, and deliver recommendations that executives can act on.
 
-For a structured approach to SA interviews including architecture design challenges, check out [The 0→1 Solutions Architect Interview Playbook](https://valenx.org/books/sa).
+For a structured approach to SA interviews including architecture design challenges, check out [The 0→1 Solutions Architect Interview Playbook](https://www.amazon.com/dp/B0H295RKHP).

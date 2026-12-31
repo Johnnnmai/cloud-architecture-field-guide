@@ -70,4 +70,4 @@ You can step into an SA role by translating your on-premises infrastructure know
 
 You can close the operational reality gap that many SAs struggle with. Understanding how infrastructure actually behaves in production - capacity limits, failure modes, monitoring blind spots, recovery procedures - gives your architecture designs credibility that pure-design approaches lack. When you say "this architecture will have operational challenges," engineering teams listen because you have managed similar systems.
 
-For a structured approach to SA interviews including architecture design challenges, check out [The 0→1 Solutions Architect Interview Playbook](https://valenx.org/books/sa).
+For a structured approach to SA interviews including architecture design challenges, check out [The 0→1 Solutions Architect Interview Playbook](https://www.amazon.com/dp/B0H295RKHP).

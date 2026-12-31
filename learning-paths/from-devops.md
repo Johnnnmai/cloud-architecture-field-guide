@@ -50,4 +50,4 @@ You can step into an SA role by expanding from "how do I build this?" to "should
 
 You can close the operational reality gap that many SAs struggle with. Understanding what it costs to operate a system, how monitoring actually works at scale, what deployment patterns reduce blast radius, and how to recover from outages - these are skills that whiteboard-only SAs often lack. When you say "this architecture is operationally complex," you speak from experience, and both engineering teams and customers trust that.
 
-For a structured approach to SA interviews including architecture design challenges, check out [The 0→1 Solutions Architect Interview Playbook](https://valenx.org/books/sa).
+For a structured approach to SA interviews including architecture design challenges, check out [The 0→1 Solutions Architect Interview Playbook](https://www.amazon.com/dp/B0H295RKHP).
