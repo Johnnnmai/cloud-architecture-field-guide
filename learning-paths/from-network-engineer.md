@@ -67,4 +67,4 @@ You can step into an SA role by expanding from network-layer design to full-stac
 
 You can close the networking depth gap that most SAs struggle with. Understanding VPC peering limits, Transit Gateway route propagation, DNS resolution across hybrid environments, and network performance troubleshooting - these are skills that application-first SAs often lack. When a customer's architecture has connectivity issues or performance problems, you diagnose the root cause faster than anyone else in the room.
 
-For a structured approach to SA interviews including architecture design challenges, check out [The 0→1 Solutions Architect Interview Playbook](https://valenx.org/books/sa).
+For a structured approach to SA interviews including architecture design challenges, check out [The 0→1 Solutions Architect Interview Playbook](https://www.amazon.com/dp/B0H295RKHP).

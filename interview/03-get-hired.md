@@ -42,7 +42,7 @@ From 40+ SA interviews at cloud providers and consulting firms:
 
 The 80/20 rule: 80% of interview success comes from how you communicate your architecture thinking. Only 20% is raw technical knowledge. An articulate SA who knows 80% of services beats a silent expert who knows 100%.
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 Solutions Architect Interview Playbook](https://valenx.org/books/sa).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 Solutions Architect Interview Playbook](https://www.amazon.com/dp/B0H295RKHP).
 
 
 ## Portfolio Strategy

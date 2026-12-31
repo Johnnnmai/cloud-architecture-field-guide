@@ -110,7 +110,7 @@ From interviews and hiring manager observations:
 - GitHub repos with IaC templates carry more weight than slide decks. A working Terraform module that deploys a reference architecture demonstrates hands-on credibility.
 - Published writing as signal. Technical blog posts about architecture decisions, migration experiences, or cost optimization findings on Medium, LinkedIn, or a personal blog add credibility.
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 Solutions Architect Interview Playbook](https://valenx.org/books/sa).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 Solutions Architect Interview Playbook](https://www.amazon.com/dp/B0H295RKHP).
 
 
 ## How to Pick a Project

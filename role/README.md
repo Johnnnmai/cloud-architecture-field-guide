@@ -2,7 +2,7 @@
 
 Analysis of what solutions architects actually do, based on 860+ job descriptions from major job boards (January 2026).
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 Solutions Architect Interview Playbook](https://valenx.org/books/sa).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 Solutions Architect Interview Playbook](https://www.amazon.com/dp/B0H295RKHP).
 
 ## Contents
 

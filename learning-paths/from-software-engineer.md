@@ -49,4 +49,4 @@ You can already join an architecture team by contributing application-level desi
 
 You can close the application-architecture gap that many SAs struggle with. Understanding how microservices communicate, where database bottlenecks occur, how caching strategies affect consistency, and what deployment patterns reduce risk - these are skills that infrastructure-first SAs often lack. Engineering teams trust you faster because you understand their constraints.
 
-For a structured approach to SA interviews including architecture design challenges, check out [The 0→1 Solutions Architect Interview Playbook](https://valenx.org/books/sa).
+For a structured approach to SA interviews including architecture design challenges, check out [The 0→1 Solutions Architect Interview Playbook](https://www.amazon.com/dp/B0H295RKHP).
